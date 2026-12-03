@@ -1,6 +1,6 @@
-# Nattredaktören v1.0 (PWA-test)
+# Nattredaktören v1.1 (UI-test)
 
-Lokal redigering av TXT/MD-filer. Ingen backend, inget konto, ingen uppladdning av manus. PWA-versionen behåller redigerings- och sparlogiken från v0.9.3.
+En kompakt lokal skrivmiljö för Markdown- och TXT-filer, med ett gränssnitt inspirerat av utvecklingsverktyg. Ingen backend, inget konto, ingen uppladdning av manus. Version 1.1 behåller redigerings- och sparlogiken från v1.0. Appen är öppen källkod under [MIT-licensen](LICENSE).
 
 ## ChromeOS: lokalt test
 
@@ -14,7 +14,7 @@ Samma protokoll, värd och port krävs för att behålla gamla webbläsarinstäl
 
 ## Alternativ: GitHub Pages
 
-Publicera endast appfilerna via Settings → Pages → Deploy from a branch → pwa-v1.0 → /(root). Öppna den adress som GitHub visar, installera från Chrome, ge åtkomst till lokal manusmapp. HTTPS-adressen har separat webbläsarlagring; välj mapp och typografi på nytt. Manusfilerna skickas inte till GitHub av appen. Publicera aldrig manus, privata nycklar eller andra privata filer här.
+Publicera endast appfilerna via Settings → Pages → Deploy from a branch → ui-v1.1 → /(root). Öppna den adress som GitHub visar, installera från Chrome, ge åtkomst till lokal manusmapp. HTTPS-adressen har separat webbläsarlagring; välj mapp och typografi på nytt. Manusfilerna skickas inte till GitHub av appen. Publicera aldrig manus, privata nycklar eller andra privata filer här.
 
 ## Uppdatering
 
