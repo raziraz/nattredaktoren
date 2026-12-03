@@ -1,5 +1,10 @@
 # Versionshistorik
 
+## 1.2.1
+- Elektriskt blå primäraccent, lime och signalorange; neutral svart bakgrund.
+- Samma logotypform, uppdaterade färger i logotyp, favicon och PWA-ikoner.
+- Oförändrade mått, typografi, ikonformer och JavaScript för redigering, återställning och sparning. Cacheversion 1.2.1.
+
 ## 1.2
 - Neutral svart bakgrund, tydligare kontraster och mint/violett/blå/rosa accenter.
 - Egen ikonfamilj för filträd, filtyper och verktyg.

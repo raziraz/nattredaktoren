@@ -1,6 +1,6 @@
-# Nattredaktören v1.2
+# Nattredaktören v1.2.1
 
-En kompakt lokal skrivmiljö för Markdown- och TXT-filer, med ett gränssnitt inspirerat av utvecklingsverktyg. Ingen backend, inget konto, ingen uppladdning av manus. Version 1.2 behåller redigerings- och sparlogiken från v1.0. Appen är öppen källkod under [MIT-licensen](LICENSE).
+En kompakt lokal skrivmiljö för Markdown- och TXT-filer, med ett gränssnitt inspirerat av utvecklingsverktyg. Ingen backend, inget konto, ingen uppladdning av manus. Version 1.2.1 behåller redigerings- och sparlogiken från v1.0. Appen är öppen källkod under [MIT-licensen](LICENSE).
 
 ## ChromeOS: lokalt test
 
