@@ -1,5 +1,12 @@
 # Versionshistorik
 
+## 1.2
+- Neutral svart bakgrund, tydligare kontraster och mint/violett/blå/rosa accenter.
+- Egen ikonfamilj för filträd, filtyper och verktyg.
+- Ingen välkomstvy när projektmappen är öppnad; senaste filen återställs om den är tillgänglig. Diskret filvalsinstruktion annars.
+- Återställning hanterar borttagna mappar/filer utan att lämna välkomstvyn felaktigt synlig.
+- Oförändrade typografiinställningar, styckelogik, lagringsnycklar och sparfunktioner. Cacheversion 1.2.
+
 ## 1.1 (UI-test)
 - Kompakt gränssnitt med grafit, turkos, violett och korall.
 - Ny fristående N-symbol, favicon och PWA-ikoner.

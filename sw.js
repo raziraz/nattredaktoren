@@ -1,7 +1,7 @@
 'use strict';
 // Cache only the app shell; never manuscript content or arbitrary requests.
 const PREFIX = 'nattredaktoren-shell-' + self.registration.scope + '-';
-const CACHE = PREFIX + '1.1';
+const CACHE = PREFIX + '1.2';
 const assets = ['./', './index.html', './manifest.webmanifest', './pwa.js', './icons/icon-192.svg', './icons/icon-512.svg'];
 const urls = new Set(assets.map(path => new URL(path, self.registration.scope).href));
 self.addEventListener('install', event => {
