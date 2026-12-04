@@ -1,5 +1,9 @@
 # Versionshistorik
 
+## 1.3.3
+- Högre kontrast för stavfel: korallröd vågig linje och mörkröd bakgrund via webbläsarens stavfelsmarkering.
+- Endast visuell CSS-ändring; redigerarens JavaScript, återställning, ikoner och lagringslogik oförändrade. Cacheversion 1.3.3.
+
 ## 1.3.2
 - Avbrytbar uppstart, tidsgränser för sparad mapp/behörighet och återläsning. Manuell mappväljare tillgänglig även vid blockerad återställning.
 - Återställningen förbereder arbetsytan separat och ignorerar föråldrade resultat efter avbrott.

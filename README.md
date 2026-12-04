@@ -1,4 +1,4 @@
-# Nattredaktören v1.3.2
+# Nattredaktören v1.3.3
 
 En kompakt lokal skrivmiljö för Markdown- och TXT-filer, med ett gränssnitt inspirerat av utvecklingsverktyg. Ingen backend, inget konto, ingen uppladdning av manus. Version 1.3 behåller redigerings- och sparlogiken från v1.0. Appen är öppen källkod under [MIT-licensen](LICENSE).
 
@@ -29,3 +29,5 @@ Båda redigeringslägena anger svenska (sv-SE). Under Aa kan stavningskontrollen
 Runda standardikoner och maskbara ikoner med säkerhetsmarginal. Vid ikonbyte: skapa nya versionsmärkta filnamn, uppdatera manifestets ikonadresser, manifestlänken i HTML och service workerns cachelista. Behåll appens id, scope och start_url. Chrome kan kräva godkännande av ikonändringen. ChromeOS-installation och offlinefunktion behöver funktionstestas på enheten.
 
 Vid långsam eller blockerad återställning: välj mapp i stället. Återställning av sparad behörighet och filträd har tidsgränser; sena resultat får inte ta över ett manuellt mappval. Inga sparade manus eller inställningar raderas. ChromeOS och offline måste funktionstestas på enheten.
+
+Stavfel får korallröd vågig understrykning och mörkt rödtonad bakgrund via CSS `::spelling-error` där Chrome stöder detta. I övriga webbläsare används deras standardmarkering. Ingen ändring av text eller rättstavningsmotor. Visuell kontroll i ChromeOS och offlinefunktion återstår.
