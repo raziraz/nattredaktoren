@@ -1,5 +1,10 @@
 # Versionshistorik
 
+## 1.3.1
+- Rund rödgul-vit appikon samt maskbara ikoner för operativsystemets egen form.
+- Versionsmärkta ikonadresser och manifestlänk för att undvika återanvändning av gamla installationsikoner.
+- Oförändrad appidentitet, editor, stavningskontroll och lagringslogik. Cacheversion 1.3.1.
+
 ## 1.3
 - Ny kompakt logotyp inspirerad av 1970-talets cykelgrafik: vit, röd och gul, med plana band och diskret skuggyta. Uppdaterad favicon och PWA-ikoner.
 - Svensk stavningskontroll (sv-SE) i båda redigeringslägena och sparad av/på-inställning under Aa. Webbläsarens svenska ordlista krävs; grundläggande stavningskontroll rekommenderas för integritet.
