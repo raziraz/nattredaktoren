@@ -1,5 +1,10 @@
 # Versionshistorik
 
+## 1.3.2
+- Avbrytbar uppstart, tidsgränser för sparad mapp/behörighet och återläsning. Manuell mappväljare tillgänglig även vid blockerad återställning.
+- Återställningen förbereder arbetsytan separat och ignorerar föråldrade resultat efter avbrott.
+- Oförändrade lagringsnycklar, sparning, rättstavning och ikoner. Cacheversion 1.3.2.
+
 ## 1.3.1
 - Rund rödgul-vit appikon samt maskbara ikoner för operativsystemets egen form.
 - Versionsmärkta ikonadresser och manifestlänk för att undvika återanvändning av gamla installationsikoner.
