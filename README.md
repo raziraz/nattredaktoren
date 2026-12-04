@@ -1,6 +1,6 @@
-# Nattredaktören v1.2.1
+# Nattredaktören v1.3
 
-En kompakt lokal skrivmiljö för Markdown- och TXT-filer, med ett gränssnitt inspirerat av utvecklingsverktyg. Ingen backend, inget konto, ingen uppladdning av manus. Version 1.2.1 behåller redigerings- och sparlogiken från v1.0. Appen är öppen källkod under [MIT-licensen](LICENSE).
+En kompakt lokal skrivmiljö för Markdown- och TXT-filer, med ett gränssnitt inspirerat av utvecklingsverktyg. Ingen backend, inget konto, ingen uppladdning av manus. Version 1.3 behåller redigerings- och sparlogiken från v1.0. Appen är öppen källkod under [MIT-licensen](LICENSE).
 
 ## ChromeOS: lokalt test
 
@@ -19,3 +19,7 @@ Publicera endast appfilerna via Settings → Pages → Deploy from a branch → 
 ## Uppdatering
 
 Höj versionsnumret i HTML och cacheversionen i sw.js vid varje release. Öppna med nätåtkomst eller lokal server för att hämta uppdateringen. Spara och stäng alla appfönster före ny start. Ingen framtvingad omladdning. Manusfiler lagras inte i service worker-cachen. Appens cache ersätter inte säkerhetskopior av manus.
+
+## Svensk stavningskontroll
+
+Båda redigeringslägena anger svenska (sv-SE). Under Aa kan stavningskontrollen slås av och på. Chrome/ChromeOS måste ha svensk ordlista och stavningskontroll aktiverad. Välj grundläggande, inte förbättrad stavningskontroll, för att hålla texten lokal. Appen utför ingen egen automatisk textkorrigering och använder ingen extern stavningstjänst. Högerklicka på ett markerat ord för webbläsarens förslag.

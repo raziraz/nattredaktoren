@@ -1,5 +1,10 @@
 # Versionshistorik
 
+## 1.3
+- Ny kompakt logotyp inspirerad av 1970-talets cykelgrafik: vit, röd och gul, med plana band och diskret skuggyta. Uppdaterad favicon och PWA-ikoner.
+- Svensk stavningskontroll (sv-SE) i båda redigeringslägena och sparad av/på-inställning under Aa. Webbläsarens svenska ordlista krävs; grundläggande stavningskontroll rekommenderas för integritet.
+- Oförändrad layout, färgpalett i gränssnittet, sparning och styckelogik. Cacheversion 1.3.
+
 ## 1.2.1
 - Elektriskt blå primäraccent, lime och signalorange; neutral svart bakgrund.
 - Samma logotypform, uppdaterade färger i logotyp, favicon och PWA-ikoner.
